@@ -1,0 +1,122 @@
+:root {
+    --brand: #2563eb;
+    --brand-dark: #1d4ed8;
+    --ink: #1e293b;
+    --muted: #64748b;
+    --surface: #ffffff;
+    --border: #dbe3ee;
+    --page: #f3f6fa;
+}
+
+body {
+    min-height: 100vh;
+    background: var(--page);
+    color: var(--ink);
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+.navbar {
+    background: var(--ink) !important;
+    box-shadow: 0 2px 10px rgba(15, 23, 42, 0.12);
+}
+
+.navbar-brand {
+    font-weight: 700;
+    letter-spacing: 0.01em;
+}
+
+main.container {
+    padding-top: 0.75rem;
+    padding-bottom: 3rem;
+}
+
+.card {
+    border: 1px solid var(--border);
+    border-radius: 0.75rem;
+}
+
+.card-header {
+    border-bottom: 1px solid var(--border);
+}
+
+.card-header.bg-primary {
+    background: var(--brand) !important;
+}
+
+.btn {
+    border-radius: 0.45rem;
+    font-weight: 600;
+}
+
+.btn-primary {
+    background: var(--brand);
+    border-color: var(--brand);
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+    background: var(--brand-dark);
+    border-color: var(--brand-dark);
+}
+
+.form-control,
+.form-select {
+    border-color: var(--border);
+    border-radius: 0.45rem;
+    padding: 0.65rem 0.75rem;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: #93b4f8;
+    box-shadow: 0 0 0 0.2rem rgba(37, 99, 235, 0.15);
+}
+
+.table-responsive {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 0.75rem;
+    box-shadow: 0 4px 14px rgba(15, 23, 42, 0.05);
+}
+
+.table {
+    margin-bottom: 0;
+}
+
+.table thead th {
+    background: var(--ink);
+    border-color: var(--ink);
+    color: #fff;
+    font-size: 0.82rem;
+    letter-spacing: 0.025em;
+    text-transform: uppercase;
+    white-space: nowrap;
+}
+
+.table tbody td {
+    border-color: #e8edf4;
+    vertical-align: middle;
+}
+
+.table-hover tbody tr:hover {
+    background: #edf4ff;
+}
+
+.alert {
+    border-radius: 0.65rem;
+}
+
+@media (max-width: 767.98px) {
+    main.container {
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+
+    .navbar-brand {
+        font-size: 1rem;
+    }
+
+    .table {
+        min-width: 900px;
+    }
+}
